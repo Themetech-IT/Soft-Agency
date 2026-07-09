@@ -1,0 +1,26 @@
+// common
+@import 'theme/theme';
+@import 'theme/variable';
+@import 'theme/root';
+@import 'theme/custom-animation';
+
+// ui
+@import 'ui/button';
+@import 'ui/breakpoints';
+
+// components
+@import 'components/header';
+@import 'components/footer';
+@import 'components/hero';
+@import 'components/pricing';
+@import 'components/protfolio';
+@import 'components/why-choose';
+@import 'components/counter';
+@import 'components/testimonials';
+@import 'components/about';
+@import 'components/services';
+@import 'components/faq';
+@import 'components/blog';
+@import 'components/contact';
+@import 'components/preloader';
+@import 'components/back_to_top';

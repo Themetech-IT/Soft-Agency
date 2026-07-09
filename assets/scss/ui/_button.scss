@@ -1,0 +1,19 @@
+.btn__primary {
+    color: #0A161D;
+    background-image: linear-gradient(135deg, #9FE509 0%, #4DFD83 100%);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.btn__secondary {
+    color: #fff;
+    border: 1px solid var(--Gradiant, #9FE509) !important;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .4s;
+    &:hover {
+        color: #333;
+        border: 1px solid var(--Gradiant, #9FE509) !important;
+        background-image: linear-gradient(135deg, #9FE509 0%, #4DFD83 100%);
+    }
+}

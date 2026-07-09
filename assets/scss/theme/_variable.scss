@@ -1,0 +1,23 @@
+
+
+/*----------------------
+ 11. Google Fonts
+-----------------------*/
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+$nunto: "Nunito", sans-serif;
+
+// color
+$bg-primary: #0A161D;
+
+body {
+	// font-family: $nunto;
+	background-color: $bg-primary;
+	overflow-x: hidden;
+}
+html {
+	scroll-behavior: smooth;
+	overflow-x: hidden;
+  }

@@ -1,0 +1,26 @@
+.counter {
+        &__item {
+            text-align: center;
+            border: 0.5px solid rgba(255, 255, 255, 0.02);
+            padding: 30px 0;
+            img {
+                width: 50px;
+              
+            }
+            h6 {
+                color: #DFF3FF;
+                margin-top: 26px;
+                font-size: 32px;
+                font-weight: 700;
+           
+            }
+            p {
+                color: #556070;
+                text-align: center;
+                font-size: 18px;
+                font-weight: 400;
+            }
+        }
+
+   
+}

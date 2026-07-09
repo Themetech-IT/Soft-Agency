@@ -1,0 +1,40 @@
+/*------------------
+ 09. Contact Section
+--------------------*/
+.contact {
+    @media #{$xxs} {
+        .section-sub-title {
+            font-size: 30px;
+        } 
+    }
+    &__info {
+         p {
+            color: #DFF3FF;
+            font-family: Jost;
+            font-size: 16px;
+            font-weight: 400;
+            margin: 1rem 0;
+            i {
+                color: #9FE509;
+            }
+         }
+    }
+    &__form {
+        label {
+            color: #fff;
+            font-size: 14px;
+        }
+        input, textarea {
+            border: 1px solid #1D3847;
+            border-radius: 4px;
+            &.form-control {
+                color: rgb(152, 152, 152);
+            }
+            &:focus {
+                box-shadow: none;
+                border-color: #1D3847 !important;
+            }
+        }
+
+    }
+}

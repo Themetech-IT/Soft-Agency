@@ -1,0 +1,26 @@
+/*--------------------------
+ 01.Nav Bar
+----------------------------*/
+.nav_bar {
+	border-bottom: 0.8px solid rgba(255, 255, 255, 0.23);
+	position: fixed;
+	top: 0;
+	left: 0;
+	z-index: 1000;
+	right: 0;
+	padding: 1rem 0;
+	background-color: #0A161D;
+	.nav-item {
+		margin-left: 10px;
+		font-size: 14px;
+	}
+	.navbar-toggler {
+		&:focus {
+			box-shadow: none;
+		}
+	}
+	
+}
+
+
+

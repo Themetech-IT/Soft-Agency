@@ -1,0 +1,111 @@
+/*---------------------------
+ 07. Blog Section
+------------------------*/
+.blog {
+    @media #{$xxs} {
+        .section-sub-title {
+            font-size: 30px;
+        } 
+    }
+
+    &__news {
+            display: flex;
+            flex-direction: column;
+    
+        &-content { 
+            background-color: #192329;
+            padding: 30px;
+            width: 90%;
+            margin-top: -70px;
+            margin-left: 28px;
+            z-index: 999;
+            @media #{$xxs} {
+                width: 100%;
+                margin-top: 0px;
+                margin-left: 0px;
+            }
+            
+            p {
+                color: #989898;
+                font-family: Nunito;
+                font-size: 16px;
+              
+                font-weight: 400;
+              i {
+                color: #9FE509;
+              }
+            }
+            h4 {
+                color: #DFF3FF;
+                font-family: Nunito;
+                font-size: 24px;
+                font-weight: 700;
+                margin: 17px 0;
+            }
+            a {
+                color: #9FE509;
+                font-size: 16px;
+                font-weight: 700;
+            }
+        }
+    }
+
+    &__latest {
+        display: flex;
+        @media #{$xxs} {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        img {
+            width: 225px;
+            @media #{$xxs} {
+                width: 100%;
+               
+            }
+        }
+       &-content {
+        background-color: #192329;
+        padding: 10px 25px;
+        margin: -40px;
+        margin-top: 10px;
+        width: 100%;
+        height: 130px;
+        z-index: 999;
+        @media #{$xxs} {
+            margin: 0px;
+            padding: 2rem;
+            height: 160px;
+        }
+        p {
+            color: #989898;
+            font-family: Nunito;
+            font-size: 14px;
+          
+            font-weight: 400;
+          i {
+            color: #9FE509;
+          }
+        }
+        h4 {
+            color: #DFF3FF;
+            font-family: Nunito;
+            font-size: 16px;
+            font-weight: 700;
+            margin: 15px 0;
+           
+        }
+        a {
+            color: #9FE509;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .date-time {
+            @media #{$xxs} {
+                justify-content: center;
+            } 
+        }
+       } 
+    }
+}

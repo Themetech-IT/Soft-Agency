@@ -1,0 +1,146 @@
+/*-------------------------
+ 10. Footer Section
+--------------------------*/
+.footer {
+    padding-top: 60px;
+    &__address {
+        img {
+            @media (max-width: 575px) {
+                width: 20% !important;
+            }
+        }
+        
+        p {
+            color: #989898;
+            font-family: Jost;
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 1.8;
+            i {
+                color: #9FE509;
+            }
+        }
+    }
+    &__link {
+        h5 {
+            color: #DFF3FF;
+            font-family: Nunito;
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 30px;
+        }
+
+        ul {
+           
+           li {
+            display: inline-block;
+            list-style: none;
+            padding: 8px 0;
+            a {
+                color: #989898;
+                font-family: Jost;
+                font-size: 16px;
+                font-weight: 400;
+                transition: .4s;
+                &:hover {
+                    color: #9FE509;
+                    margin-left: 4px;
+                }
+            }
+           }
+        }
+    }
+
+    &__news-later {
+        background-color: rgba(255, 255, 255, 0.02);
+        padding: 50px 30px;
+
+        label {
+            color: #DFF3FF;
+            font-family: Jost;
+            font-size: 16px;
+            font-weight: 400;
+        }
+        input {
+            color: #DFF3FF;
+            background-color: #989898;
+            display: block;
+            outline: none;
+            border: none;
+            font-size: 16px;
+            margin-bottom: 1px;
+            border-bottom: 1px solid #333;
+            border-radius: 0;
+           &:focus {
+            box-shadow: none;
+           }
+        }
+
+        .form-control:focus {
+            color: #fff;
+            background-color: transparent;
+            border-color: transparent;
+            outline: 0;
+            box-shadow: none !important;
+        }
+
+        p {
+            color: #989898;
+            font-family: Jost;
+            font-size: 16px;
+            font-weight: 400;
+
+            i {
+                color: #9FE509;
+            }
+        }
+        .form-check-input:checked {
+            background-color: #9FE509;
+            border-color: #9FE509;
+        }
+    }
+
+    &__socail-icon {
+        margin-top: 30px;
+        ul {
+           
+            li {
+                display: inline-block;
+                list-style: none;
+             a {
+                 color: #989898;
+                 font-family: Jost;
+                 font-size: 16px;
+                 font-weight: 400;
+                 padding: 8px;
+                 transition: .4s;
+                 &:hover {
+                     color: #9FE509;
+                 }
+             }
+            }
+         }
+    }
+
+    .copy-right {
+        display: flex;
+        justify-content: space-between;
+        border-top: 1px solid #333;
+        margin-top: 80px;
+        padding: 1rem 0;
+
+        p {
+            color: #DFF3FF;
+            font-family: Jost;
+            font-size: 16px;
+            font-weight: 400;
+            transition: .4s;
+            span {
+                color: #9FE509;
+            }
+            a:hover {
+                color: #9FE509;
+            }
+        }
+    }
+}

@@ -1,0 +1,46 @@
+/*------------------------
+ 08. Faq Section
+-------------------------*/
+.faq {
+    @media #{$xxs} {
+        .section-sub-title {
+            font-size: 30px;
+        } 
+    }
+    .accordion-item {
+        color: #DFF3FF !important;
+        border-radius: 0;
+        border: 1.5px solid #1D3847 !important;
+        background-color: #0A161D !important;
+        margin: 1rem 0;
+
+        .accordion-button {
+            color: #DFF3FF !important;
+            background: #0A161D !important;
+            &:focus {
+                box-shadow: none;
+            }
+            &::after {
+                filter: invert(1); /* Turns the default black arrow to white */
+                transition: filter 0.3s ease;
+            }
+           
+        }
+        .accordion-button:not(.collapsed) {
+            box-shadow:inset 0 -1px 0 #1D3847 !important;
+           
+        }
+        .accordion-button:not(.collapsed)::after {
+            filter: brightness(0) invert(1); /* Makes the arrow white when expanded */
+        }
+        .accordion-body {
+
+            p {
+                font-size: 14px;
+            }
+        }
+    }
+
+
+}
+
